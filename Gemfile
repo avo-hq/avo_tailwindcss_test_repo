@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-ruby "3.3.0"
+ruby "3.4.8"
 
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 7.1.2"
@@ -67,3 +67,4 @@ group :test do
 end
 
 gem "tailwindcss-rails", "~> 4.0"
+gem "connection_pool", "~> 2.5.4"
